@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Info Perjalanan Kereta Api</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="hero">
+  <h1>🚆 Informasi Perjalanan Kereta Api</h1>
+  <p>Rute • Cuaca Terkini • Informasi Penting</p>
+</header>
+
+<section class="card">
+  <h2>Rute Perjalanan</h2>
+  <select id="routeSelect"></select>
+  <div id="routeInfo" class="fade"></div>
+</section>
+
+<section class="card">
+  <h2>🌤 Cuaca Berdasarkan Lokasi Kamu</h2>
+  <button onclick="getWeatherAuto()">Cek Cuaca Otomatis</button>
+
+  <div id="weatherBox" class="fade weather-panel">
+    <div class="weather-anim" id="weatherAnim"></div>
+    <div id="weatherContent"></div>
+  </div>
+</section>
+
+<section class="card">
+  <h2>🎬 Video Informasi Kereta</h2>
+  <div class="videoBox">
+    <iframe src="https://www.youtube.com/embed/9Gx7YJbP4u8"
+      frameborder="0" allowfullscreen></iframe>
+  </div>
+</section>
+
+<footer>
+  <p>Template Kereta • SPCK Ready</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
